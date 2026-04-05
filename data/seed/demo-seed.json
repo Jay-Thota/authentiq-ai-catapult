@@ -1,0 +1,310 @@
+{
+  "users": [
+    {
+      "id": "user-nia",
+      "name": "Nia Johnson",
+      "email": "nia@example.com",
+      "verified_human": false,
+      "provider": "mock_pending",
+      "role": "reviewer",
+      "created_at": "2026-03-29T11:15:00.000Z"
+    },
+    {
+      "id": "user-rio",
+      "name": "Rio Gomez",
+      "email": "rio@example.com",
+      "verified_human": false,
+      "provider": "mock_pending",
+      "role": "reviewer",
+      "created_at": "2026-03-30T08:05:00.000Z"
+    },
+    {
+      "id": "user-ava",
+      "name": "Ava Chen",
+      "email": "ava@example.com",
+      "verified_human": true,
+      "provider": "world_id",
+      "role": "reviewer",
+      "created_at": "2026-03-28T13:20:00.000Z"
+    },
+    {
+      "id": "user-marco",
+      "name": "Marco Patel",
+      "email": "marco@example.com",
+      "verified_human": true,
+      "provider": "world_id",
+      "role": "reviewer",
+      "created_at": "2026-03-27T09:40:00.000Z"
+    },
+    {
+      "id": "user-admin",
+      "name": "Samira Ops",
+      "email": "ops@example.com",
+      "verified_human": true,
+      "provider": "internal",
+      "role": "admin",
+      "created_at": "2026-03-20T08:00:00.000Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-echo-brew",
+      "slug": "echo-brew-smart-mug",
+      "name": "EchoBrew Smart Mug",
+      "category": "Home Tech",
+      "price": 129,
+      "description": "A self-heating mug with app-controlled temperature presets for coffee and tea drinkers.",
+      "image": "/globe.svg"
+    },
+    {
+      "id": "prod-trailbuds",
+      "slug": "trailbuds-open-ear",
+      "name": "TrailBuds Open-Ear",
+      "category": "Audio",
+      "price": 89,
+      "description": "Outdoor headphones designed to keep runners aware of traffic while listening to music.",
+      "image": "/window.svg"
+    }
+  ],
+  "verification_status": [
+    {
+      "id": "verif-ava",
+      "user_id": "user-ava",
+      "verified_human": true,
+      "provider": "world_id",
+      "status": "verified",
+      "verified_at": "2026-03-28T13:23:00.000Z"
+    },
+    {
+      "id": "verif-marco",
+      "user_id": "user-marco",
+      "verified_human": true,
+      "provider": "world_id",
+      "status": "verified",
+      "verified_at": "2026-03-27T09:43:00.000Z"
+    },
+    {
+      "id": "verif-nia",
+      "user_id": "user-nia",
+      "verified_human": false,
+      "provider": "mock_pending",
+      "status": "pending",
+      "verified_at": null
+    },
+    {
+      "id": "verif-rio",
+      "user_id": "user-rio",
+      "verified_human": false,
+      "provider": "mock_pending",
+      "status": "pending",
+      "verified_at": null
+    },
+    {
+      "id": "verif-admin",
+      "user_id": "user-admin",
+      "verified_human": true,
+      "provider": "internal",
+      "status": "verified",
+      "verified_at": "2026-03-20T08:01:00.000Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-001",
+      "user_id": "user-ava",
+      "product_id": "prod-echo-brew",
+      "title": "Actually helpful for slow coffee mornings",
+      "body": "I bought this after too many lukewarm cups during long meetings. The battery is not magical, but on my desk it keeps an oat milk latte warm for around 80 minutes. The app pairing took one retry, then it was fine. Worth it if you sip slowly.",
+      "rating": 5,
+      "verified_human": true,
+      "provider": "world_id",
+      "created_at": "2026-03-30T09:10:00.000Z",
+      "authenticity_score": 0.92,
+      "usefulness_score": 0.89,
+      "spam_score": 0.08,
+      "is_filtered": false,
+      "duplicate_cluster_id": null
+    },
+    {
+      "id": "rev-002",
+      "user_id": "user-marco",
+      "product_id": "prod-echo-brew",
+      "title": "Good heat control, weak travel lid",
+      "body": "Temperature control is excellent and the ceramic coating is nicer than expected. My only complaint is the lid wiggles in a backpack, so I treat it as a desk mug instead of a commuter mug. For home office use it is great.",
+      "rating": 4,
+      "verified_human": true,
+      "provider": "world_id",
+      "created_at": "2026-03-29T15:20:00.000Z",
+      "authenticity_score": 0.88,
+      "usefulness_score": 0.83,
+      "spam_score": 0.12,
+      "is_filtered": false,
+      "duplicate_cluster_id": null
+    },
+    {
+      "id": "rev-003",
+      "user_id": "user-rio",
+      "product_id": "prod-echo-brew",
+      "title": "BEST MUG EVER BUY NOW",
+      "body": "Amazing amazing amazing!!! Best mug ever buy now and get one for everyone you know. Works perfectly forever and changed my life!!!",
+      "rating": 5,
+      "verified_human": false,
+      "provider": "mock_pending",
+      "created_at": "2026-03-30T12:05:00.000Z",
+      "authenticity_score": 0.23,
+      "usefulness_score": 0.14,
+      "spam_score": 0.91,
+      "is_filtered": true,
+      "duplicate_cluster_id": "cluster-echo-spam"
+    },
+    {
+      "id": "rev-004",
+      "user_id": "user-nia",
+      "product_id": "prod-echo-brew",
+      "title": "Best mug ever buy now",
+      "body": "Amazing mug best mug ever buy now. Best mug ever buy now. Amazing mug best mug ever buy now.",
+      "rating": 5,
+      "verified_human": false,
+      "provider": "mock_pending",
+      "created_at": "2026-03-30T12:07:00.000Z",
+      "authenticity_score": 0.18,
+      "usefulness_score": 0.09,
+      "spam_score": 0.95,
+      "is_filtered": true,
+      "duplicate_cluster_id": "cluster-echo-spam"
+    },
+    {
+      "id": "rev-005",
+      "user_id": "user-ava",
+      "product_id": "prod-trailbuds",
+      "title": "Safer than noise-cancelling for city runs",
+      "body": "The open-ear fit took a few runs to adjust to, but now I prefer it. I can still hear bike bells and traffic, and podcasts stay clear at medium volume. Bass is limited, so music lovers may want traditional earbuds instead.",
+      "rating": 4,
+      "verified_human": true,
+      "provider": "world_id",
+      "created_at": "2026-03-28T17:40:00.000Z",
+      "authenticity_score": 0.9,
+      "usefulness_score": 0.86,
+      "spam_score": 0.11,
+      "is_filtered": false,
+      "duplicate_cluster_id": null
+    },
+    {
+      "id": "rev-006",
+      "user_id": "user-marco",
+      "product_id": "prod-trailbuds",
+      "title": "Fine for calls, not for heavy sweat",
+      "body": "I like the microphone quality for walking calls, but after a humid long run I had to dry them before charging. Still a decent product if your main goal is awareness outdoors.",
+      "rating": 3,
+      "verified_human": true,
+      "provider": "world_id",
+      "created_at": "2026-03-27T19:00:00.000Z",
+      "authenticity_score": 0.84,
+      "usefulness_score": 0.74,
+      "spam_score": 0.15,
+      "is_filtered": false,
+      "duplicate_cluster_id": null
+    }
+  ],
+  "ml_scores": [
+    {
+      "id": "ml-001",
+      "review_id": "rev-001",
+      "authenticity_score": 0.92,
+      "usefulness_score": 0.89,
+      "spam_score": 0.08,
+      "duplicate_cluster_id": null,
+      "model_version": "seed-v1",
+      "explanation": [
+        "Contains firsthand detail about setup and battery life.",
+        "Specific tradeoff language increases usefulness.",
+        "Low spam phrasing and no near-duplicate match."
+      ]
+    },
+    {
+      "id": "ml-002",
+      "review_id": "rev-002",
+      "authenticity_score": 0.88,
+      "usefulness_score": 0.83,
+      "spam_score": 0.12,
+      "duplicate_cluster_id": null,
+      "model_version": "seed-v1",
+      "explanation": [
+        "Balanced pros and cons suggest authentic experience.",
+        "Mentions concrete usage context.",
+        "Low duplication risk."
+      ]
+    },
+    {
+      "id": "ml-003",
+      "review_id": "rev-003",
+      "authenticity_score": 0.23,
+      "usefulness_score": 0.14,
+      "spam_score": 0.91,
+      "duplicate_cluster_id": "cluster-echo-spam",
+      "model_version": "seed-v1",
+      "explanation": [
+        "Repeated promotional phrases strongly match spam patterns.",
+        "Few product-specific details reduce usefulness.",
+        "Near-duplicate content found."
+      ]
+    },
+    {
+      "id": "ml-004",
+      "review_id": "rev-004",
+      "authenticity_score": 0.18,
+      "usefulness_score": 0.09,
+      "spam_score": 0.95,
+      "duplicate_cluster_id": "cluster-echo-spam",
+      "model_version": "seed-v1",
+      "explanation": [
+        "Highly repetitive language indicates low-value content.",
+        "Minimal firsthand detail.",
+        "Clustered with another suspicious review."
+      ]
+    },
+    {
+      "id": "ml-005",
+      "review_id": "rev-005",
+      "authenticity_score": 0.9,
+      "usefulness_score": 0.86,
+      "spam_score": 0.11,
+      "duplicate_cluster_id": null,
+      "model_version": "seed-v1",
+      "explanation": [
+        "Specific use case for city runs improves trust.",
+        "Balanced limitations make the review more credible.",
+        "No duplication issues detected."
+      ]
+    },
+    {
+      "id": "ml-006",
+      "review_id": "rev-006",
+      "authenticity_score": 0.84,
+      "usefulness_score": 0.74,
+      "spam_score": 0.15,
+      "duplicate_cluster_id": null,
+      "model_version": "seed-v1",
+      "explanation": [
+        "Concrete drawback improves authenticity.",
+        "Useful but shorter than top-ranked reviews.",
+        "Low spam confidence."
+      ]
+    }
+  ],
+  "nullifiers": [],
+  "review_flags": [
+    {
+      "id": "flag-001",
+      "review_id": "rev-003",
+      "reason": "spam_pattern",
+      "severity": "high"
+    },
+    {
+      "id": "flag-002",
+      "review_id": "rev-004",
+      "reason": "near_duplicate",
+      "severity": "high"
+    }
+  ]
+}
